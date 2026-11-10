@@ -41,14 +41,14 @@ The fluid–solid interface patches `fluid_to_solid` and `solid_to_fluid` are cr
 
 ## Mesh
 
-The fine mesh of the RF-4 plate fin heat sink (11.7 million cells) is available at:
-
-> *Zenodo DOI to be added*
+The fine mesh of the RF-4 plate fin heat sink (11.7 million cells) is available on Zenodo:
+[doi.org/10.5281/zenodo.24110990](https://doi.org/10.5281/zenodo.24110990).
+Decompress it with `xz -d RF-4.msh.xz` before running the case.
 
 ## Running the case
 
 ```sh
-./Allrun RF-4_L3.msh 16
+./Allrun RF-4.msh 16
 ```
 
 The first argument is the path to the mesh, the second the number of cores (default 16). `Allrun` converts
