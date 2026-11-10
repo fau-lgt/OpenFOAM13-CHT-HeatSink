@@ -1,0 +1,9 @@
+*.msh
+log.*
+processor*
+postProcessing/
+[1-9]*/
+polyMesh/
+cellToRegion
+case.foam
+results.csv

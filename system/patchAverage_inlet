@@ -1,0 +1,16 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+patch   inlet;
+
+fields  (T p);
+
+operation areaAverage;
+
+#includeEtc "caseDicts/functions/surfaceFieldValue/patchValue.cfg"
+
+// ************************************************************************* //

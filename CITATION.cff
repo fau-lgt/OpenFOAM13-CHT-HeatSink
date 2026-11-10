@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this case, please cite it as below."
+title: "OpenFOAM13-CHT-HeatSink: conjugate heat transfer case of an air-cooled heat sink in a wind tunnel test section"
+type: software
+authors:
+  - family-names: Djabraian
+    given-names: Serouj
+    affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg, Chair of Casting Technology"
+repository-code: "https://github.com/Djabraianserouj/OpenFOAM13-CHT-HeatSink"
+license: MIT
+version: "1.0.0"
+keywords:
+  - OpenFOAM
+  - conjugate heat transfer
+  - heat sink
+  - forced convection
+  - k-omega SST

@@ -1,0 +1,16 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+type            wallHeatFlux;
+libs            ("libfieldFunctionObjects.so");
+region          fluid;
+patch           fluid_to_solid;
+
+executeControl  writeTime;
+writeControl    writeTime;
+
+// ************************************************************************* //

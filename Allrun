@@ -1,0 +1,22 @@
+#!/bin/sh
+# Usage: ./Allrun <mesh.msh> [number of cores]
+# Converts the Fluent mesh, splits it into the fluid and solid regions, runs foamMultiRun
+# and writes the results to results.csv.
+cd "${0%/*}" || exit 1
+. "$WM_PROJECT_DIR/bin/tools/RunFunctions"
+
+mesh=${1:?"Usage: ./Allrun <mesh.msh> [number of cores]"}
+cores=${2:-16}
+
+runApplication fluent3DMeshToFoam "$mesh"
+rm -f constant/polyMesh/faceZones
+runApplication splitMeshRegions -cellZonesOnly
+
+foamDictionary -entry numberOfSubdomains -set "$cores" system/decomposeParDict
+runApplication decomposePar -allRegions -force
+runParallel foamMultiRun
+runApplication reconstructPar -allRegions -latestTime
+rm -rf processor*
+
+touch case.foam
+python3 extractData.py
