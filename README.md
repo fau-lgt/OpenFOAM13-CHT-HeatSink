@@ -41,9 +41,9 @@ The fluid–solid interface patches `fluid_to_solid` and `solid_to_fluid` are cr
 
 ## Mesh
 
-The fine mesh of the RF-4 plate fin heat sink (11.7 million cells) is available on Zenodo:
+The fine meshes of all 14 heat sinks of the paper are available on Zenodo:
 [doi.org/10.5281/zenodo.24110990](https://doi.org/10.5281/zenodo.24110990).
-Decompress it with `xz -d RF-4.msh.xz` before running the case.
+Decompress a mesh with `xz -d <name>.msh.xz` before running the case, for example `xz -d RF-4.msh.xz`.
 
 ## Running the case
 
