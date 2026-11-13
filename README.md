@@ -5,7 +5,8 @@ low-speed wind tunnel, solved with `foamMultiRun` and the k-ω SST turbulence mo
 
 The case was used to compare topology-optimized and conventional pin fin and plate fin heat sinks in:
 
-> S. Djabraian et al., *title to be added*, Applied Thermal Engineering (submitted).
+> S. Djabraian, F. Teichmann, S. Müller, *Topology Optimization of Air-Cooled Heat Sinks: Design Strategies,
+> Numerical Simulation, and Experimental Validation*.
 
 ## Case setup
 
@@ -43,7 +44,7 @@ The fluid–solid interface patches `fluid_to_solid` and `solid_to_fluid` are cr
 
 The fine meshes of all 14 heat sinks of the paper are available on Zenodo:
 [doi.org/10.5281/zenodo.24110990](https://doi.org/10.5281/zenodo.24110990).
-Decompress a mesh with `xz -d <name>.msh.xz` before running the case, for example `xz -d RF-4.msh.xz`.
+Decompress a mesh with `xz -d <design>.msh.xz`, e.g. `xz -d RF-4.msh.xz`, before running the case.
 
 ## Running the case
 
