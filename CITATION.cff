@@ -6,7 +6,7 @@ authors:
   - family-names: Djabraian
     given-names: Serouj
     affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg, Chair of Casting Technology"
-repository-code: "https://github.com/Djabraianserouj/OpenFOAM13-CHT-HeatSink"
+repository-code: "https://github.com/fau-lgt/OpenFOAM13-CHT-HeatSink"
 license: MIT
 version: "1.0.0"
 keywords:
