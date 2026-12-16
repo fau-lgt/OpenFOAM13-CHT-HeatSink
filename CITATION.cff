@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this case, please cite it as below."
+message: "If you use this case, please cite the paper below."
 title: "OpenFOAM13-CHT-HeatSink: conjugate heat transfer case of an air-cooled heat sink in a wind tunnel test section"
 type: software
 authors:
   - family-names: Djabraian
     given-names: Serouj
     affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg, Chair of Casting Technology"
+    orcid: "https://orcid.org/0009-0002-2093-1243"
 repository-code: "https://github.com/fau-lgt/OpenFOAM13-CHT-HeatSink"
 license: MIT
 version: "1.0.0"
@@ -15,3 +16,18 @@ keywords:
   - heat sink
   - forced convection
   - k-omega SST
+preferred-citation:
+  type: article
+  title: "Topology Optimization of Air-Cooled Heat Sinks: Design Strategies, Numerical Simulation, and Experimental Validation"
+  authors:
+    - family-names: Djabraian
+      given-names: Serouj
+      orcid: "https://orcid.org/0009-0002-2093-1243"
+    - family-names: Teichmann
+      given-names: Fabian
+    - family-names: Müller
+      given-names: Sebastian
+  journal: "arXiv preprint arXiv:2612.24937"
+  year: 2026
+  doi: "10.48550/arXiv.2612.24937"
+  url: "https://arxiv.org/abs/2612.24937"
