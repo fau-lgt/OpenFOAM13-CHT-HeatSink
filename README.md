@@ -6,7 +6,8 @@ low-speed wind tunnel, solved with `foamMultiRun` and the k-ω SST turbulence mo
 The case was used to compare topology-optimized and conventional pin fin and plate fin heat sinks in:
 
 > S. Djabraian, F. Teichmann, S. Müller, *Topology Optimization of Air-Cooled Heat Sinks: Design Strategies,
-> Numerical Simulation, and Experimental Validation*.
+> Numerical Simulation, and Experimental Validation*, arXiv:2612.24937 (2026).
+> [doi.org/10.48550/arXiv.2612.24937](https://doi.org/10.48550/arXiv.2612.24937)
 
 ## Case setup
 
@@ -75,7 +76,7 @@ R_hs = 1.477 K/W and Δp = 9.29 Pa.
 ## Citation
 
 If you use this case or the mesh, please cite the paper above. GitHub's **Cite this repository** button
-gives the reference of this repository.
+gives the reference of the paper in APA and BibTeX format.
 
 ## License
 
